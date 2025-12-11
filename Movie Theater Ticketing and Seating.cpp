@@ -358,7 +358,7 @@ int main() {
         }
 
         else if (choice == 8) {
-            cout << "Goodbye!\n";
+            cout << "Enjoy your movie!\n";
             break;
         }
 
